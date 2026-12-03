@@ -23,8 +23,8 @@ bool checkC = int.TryParse(Console.ReadLine(), out c);
 // NẾU TẤT CẢ KIỂM TRA = TRUE thì thực hiện các tính toán
 if (checkA && checkB && checkC)
 {
-    int tong = a + b + c;
-    int tich = a * b * c;
+    int tong = a + b + c; // cộng 3 số
+    int tich = a * b * c; // nhân 3 số
     int TBC = tong / 3;
     int max = a;
 
@@ -44,7 +44,7 @@ if (checkA && checkB && checkC)
 }
 else
 {
-    Console.WriteLine("Có gì đó sai sai! check lại các giá trị nhập");
+    Console.WriteLine("Có gì đó sai sai! check lại các giá trị nhập.");
 }    
 
 
